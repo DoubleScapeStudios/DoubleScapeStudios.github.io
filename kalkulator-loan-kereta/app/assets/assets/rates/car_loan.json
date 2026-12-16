@@ -1,0 +1,30 @@
+{
+  "version": "2026-12",
+  "lastReviewed": "2026-12-02",
+  "notes": "Defaults are typical market figures, not official rates. Road tax: Peninsular Malaysia, private saloon car, individual owner, petrol/diesel. Verify against JPJ before each release.",
+  "sources": {
+    "hirePurchase": "Hire-Purchase Act 1967 (flat rate, Rule of 78 rebate on early settlement)",
+    "roadTax": "https://www.jpj.gov.my (motor vehicle licence rates)"
+  },
+  "loan": {
+    "maxTenureYears": 9,
+    "defaultTenureYears": 7,
+    "defaultFlatRatePercent": 2.8,
+    "defaultDownPaymentPercent": 10,
+    "affordabilityPercentOfNetIncome": 20
+  },
+  "roadTax": {
+    "region": "peninsular",
+    "bands": [
+      { "upToCc": 1000, "baseRm": 20, "perCcAbovePrevious": 0 },
+      { "upToCc": 1200, "baseRm": 55, "perCcAbovePrevious": 0 },
+      { "upToCc": 1400, "baseRm": 70, "perCcAbovePrevious": 0 },
+      { "upToCc": 1600, "baseRm": 90, "perCcAbovePrevious": 0 },
+      { "upToCc": 1800, "baseRm": 200, "perCcAbovePrevious": 0.40 },
+      { "upToCc": 2000, "baseRm": 280, "perCcAbovePrevious": 0.50 },
+      { "upToCc": 2500, "baseRm": 380, "perCcAbovePrevious": 1.00 },
+      { "upToCc": 3000, "baseRm": 880, "perCcAbovePrevious": 2.50 },
+      { "upToCc": null, "baseRm": 2130, "perCcAbovePrevious": 4.50 }
+    ]
+  }
+}

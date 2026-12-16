@@ -1,0 +1,51 @@
+{
+  "version": "2026-11",
+  "lastReviewed": "2026-11-30",
+  "notes": "Peninsular Malaysia domestic tariff (from July 2025). Verify against the official TNB tariff page before each release and update 'afa' every month. Bump 'version' on any change.",
+  "sources": {
+    "tariff": "https://www.tnb.com.my (residential tariff, from July 2025)",
+    "afa": "https://www.tnb.com.my (monthly Automatic Fuel Adjustment announcement)"
+  },
+  "energy": {
+    "senPerKwh": 27.03,
+    "highUsageSenPerKwh": 37.03,
+    "highUsageAboveKwh": 1500
+  },
+  "capacitySenPerKwh": 4.55,
+  "networkSenPerKwh": 12.85,
+  "retail": {
+    "monthlyRm": 10.0,
+    "waivedUpToKwh": 600
+  },
+  "afa": {
+    "month": "2026-11",
+    "senPerKwh": 3.60,
+    "waivedUpToKwh": 600
+  },
+  "eei": [
+    { "upToKwh": 200, "senPerKwh": 25.0 },
+    { "upToKwh": 250, "senPerKwh": 24.5 },
+    { "upToKwh": 300, "senPerKwh": 22.5 },
+    { "upToKwh": 350, "senPerKwh": 21.0 },
+    { "upToKwh": 400, "senPerKwh": 17.0 },
+    { "upToKwh": 450, "senPerKwh": 14.5 },
+    { "upToKwh": 500, "senPerKwh": 12.0 },
+    { "upToKwh": 550, "senPerKwh": 10.5 },
+    { "upToKwh": 600, "senPerKwh": 9.0 },
+    { "upToKwh": 650, "senPerKwh": 7.5 },
+    { "upToKwh": 700, "senPerKwh": 5.5 },
+    { "upToKwh": 750, "senPerKwh": 4.5 },
+    { "upToKwh": 800, "senPerKwh": 4.0 },
+    { "upToKwh": 850, "senPerKwh": 2.5 },
+    { "upToKwh": 900, "senPerKwh": 1.0 },
+    { "upToKwh": 1000, "senPerKwh": 0.5 }
+  ],
+  "sst": {
+    "rate": 0.08,
+    "appliesAboveKwh": 600
+  },
+  "kwtbb": {
+    "rate": 0.016,
+    "appliesAboveKwh": 300
+  }
+}

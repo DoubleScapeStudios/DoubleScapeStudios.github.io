@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://doublescapestudios.github.io/sitemap.xml

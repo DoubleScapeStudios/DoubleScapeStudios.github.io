@@ -1,0 +1,25 @@
+{
+  "version": "2026-12",
+  "lastReviewed": "2026-12-02",
+  "notes": "Only add a state when its nisab and uruf are confirmed with that state's zakat body. Nisab changes yearly (twice a year in Selangor). Bump 'version' on any change.",
+  "rate": 0.025,
+  "nisabGoldGrams": 85,
+  "states": [
+    {
+      "id": "wp",
+      "name": { "ms": "Wilayah Persekutuan", "en": "Federal Territories" },
+      "nisab": 33996,
+      "nisabPeriod": { "ms": "2026", "en": "2026" },
+      "urufGrams": 800,
+      "source": "Nisab: PPZ-MAIWP zakat.com.my (2026, gold RM399.95/g). Uruf: secondary sources — confirm with PPZ."
+    },
+    {
+      "id": "selangor",
+      "name": { "ms": "Selangor", "en": "Selangor" },
+      "nisab": 38748,
+      "nisabPeriod": { "ms": "Julai–Disember 2026", "en": "July–December 2026" },
+      "urufGrams": 800,
+      "source": "Nisab: Jul–Dec 2026 per secondary sources (Jan–Jun RM42,047) — confirm with LZS. Uruf 800 g, excess-only method per LZS worked example."
+    }
+  ]
+}

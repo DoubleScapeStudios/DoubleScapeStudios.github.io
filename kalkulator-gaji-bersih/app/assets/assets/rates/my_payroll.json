@@ -1,0 +1,66 @@
+{
+  "version": "2026-11",
+  "lastReviewed": "2026-11-26",
+  "notes": "Verify every number against the official sources before each release. Bump 'version' when anything changes.",
+  "sources": {
+    "epf": "https://www.kwsp.gov.my (Third Schedule contribution rates)",
+    "socso": "https://www.perkeso.gov.my (contribution table, wage ceiling)",
+    "eis": "https://www.perkeso.gov.my (EIS contribution table)",
+    "tax": "https://www.hasil.gov.my (resident tax rates, reliefs, MTD/PCB)"
+  },
+  "epf": {
+    "citizenBelow60": {
+      "employee": 0.11,
+      "employerUpToThreshold": 0.13,
+      "employerAboveThreshold": 0.12,
+      "employerThreshold": 5000
+    },
+    "citizen60Plus": {
+      "employee": 0.0,
+      "employerUpToThreshold": 0.04,
+      "employerAboveThreshold": 0.04,
+      "employerThreshold": 5000
+    },
+    "nonCitizen": {
+      "employee": 0.02,
+      "employerUpToThreshold": 0.02,
+      "employerAboveThreshold": 0.02,
+      "employerThreshold": 5000
+    }
+  },
+  "socso": {
+    "wageCeiling": 6000,
+    "employeeRate": 0.005,
+    "employerRate": 0.0175,
+    "employerRateInjuryOnly": 0.0125
+  },
+  "eis": {
+    "wageCeiling": 6000,
+    "employeeRate": 0.002,
+    "employerRate": 0.002
+  },
+  "tax": {
+    "brackets": [
+      { "upTo": 5000, "rate": 0.0 },
+      { "upTo": 20000, "rate": 0.01 },
+      { "upTo": 35000, "rate": 0.03 },
+      { "upTo": 50000, "rate": 0.06 },
+      { "upTo": 70000, "rate": 0.11 },
+      { "upTo": 100000, "rate": 0.19 },
+      { "upTo": 400000, "rate": 0.25 },
+      { "upTo": 600000, "rate": 0.26 },
+      { "upTo": 2000000, "rate": 0.28 },
+      { "upTo": null, "rate": 0.30 }
+    ],
+    "individualRelief": 9000,
+    "spouseRelief": 4000,
+    "childRelief": 2000,
+    "epfReliefCap": 4000,
+    "socsoEisReliefCap": 350,
+    "rebateIncomeLimit": 35000,
+    "rebateSelf": 400,
+    "rebateSpouse": 400,
+    "nonResidentRate": 0.30,
+    "minMonthlyPcb": 10
+  }
+}
