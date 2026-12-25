@@ -1,15 +1,16 @@
 {
   "version": "2026-12",
   "lastReviewed": "2026-12-02",
-  "notes": "Defaults are typical market figures, not official rates. Road tax: Peninsular Malaysia, private saloon car, individual owner, petrol/diesel. Verify against JPJ before each release.",
+  "notes": "Defaults are typical market figures, not official rates. The effective default is the flat default expressed as an effective rate over 7 years. Road tax: Peninsular Malaysia, private saloon car, individual owner, petrol/diesel. Verify against JPJ before each release.",
   "sources": {
-    "hirePurchase": "Hire-Purchase Act 1967 (flat rate, Rule of 78 rebate on early settlement)",
+    "hirePurchase": "Hire-Purchase Act 1967. Older agreements: flat rate, Rule of 78 rebate. Hire-Purchase (Amendment) Act 2026, in force 1 June 2026 (full compliance 1 April 2027): reducing balance, effective interest rate",
     "roadTax": "https://www.jpj.gov.my (motor vehicle licence rates)"
   },
   "loan": {
     "maxTenureYears": 9,
     "defaultTenureYears": 7,
     "defaultFlatRatePercent": 2.8,
+    "defaultEffectiveRatePercent": 5.2,
     "defaultDownPaymentPercent": 10,
     "affordabilityPercentOfNetIncome": 20
   },
